@@ -21,6 +21,7 @@ export default defineConfig({
         background_color: '#0f0f23',
         display: 'standalone',
         start_url: '/loan-shark/',
+        scope: '/loan-shark/',
 
         icons: [
           {
